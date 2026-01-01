@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "url": "https://example.com/image1.jpg",
+    "thumb": "https://example.com/thumb1.jpg",
+    "downloads": 120,
+    "favs": 45
+  },
+  {
+    "id": 2,
+    "url": "https://example.com/image2.jpg",
+    "thumb": "https://example.com/thumb2.jpg",
+    "downloads": 80,
+    "favs": 12
+  }
+]
